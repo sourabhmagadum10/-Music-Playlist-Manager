@@ -1,0 +1,1 @@
+import React from "react"; export default function Input({label,...props}){return <label className="input-wrap">{label&&<span className="input-label">{label}</span>}<input className="text-input" {...props}/></label>}

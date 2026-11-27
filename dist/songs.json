@@ -1,0 +1,86 @@
+[
+  {
+    "id": 1,
+    "title": "Midnight City",
+    "artist": "M83",
+    "genre": "Electronic",
+    "duration": 244
+  },
+  {
+    "id": 2,
+    "title": "Golden",
+    "artist": "Harry Styles",
+    "genre": "Pop",
+    "duration": 208
+  },
+  {
+    "id": 3,
+    "title": "Dreams",
+    "artist": "Fleetwood Mac",
+    "genre": "Rock",
+    "duration": 257
+  },
+  {
+    "id": 4,
+    "title": "Sunset Lover",
+    "artist": "Petit Biscuit",
+    "genre": "Electronic",
+    "duration": 237
+  },
+  {
+    "id": 5,
+    "title": "Best Part",
+    "artist": "Daniel Caesar ft. H.E.R.",
+    "genre": "R&B",
+    "duration": 209
+  },
+  {
+    "id": 6,
+    "title": "Space Song",
+    "artist": "Beach House",
+    "genre": "Indie",
+    "duration": 320
+  },
+  {
+    "id": 7,
+    "title": "Levitating",
+    "artist": "Dua Lipa",
+    "genre": "Pop",
+    "duration": 203
+  },
+  {
+    "id": 8,
+    "title": "Yellow",
+    "artist": "Coldplay",
+    "genre": "Rock",
+    "duration": 266
+  },
+  {
+    "id": 9,
+    "title": "Coffee",
+    "artist": "beabadoobee",
+    "genre": "Indie",
+    "duration": 211
+  },
+  {
+    "id": 10,
+    "title": "Get You",
+    "artist": "Daniel Caesar",
+    "genre": "R&B",
+    "duration": 230
+  },
+  {
+    "id": 11,
+    "title": "A Moment Apart",
+    "artist": "ODESZA",
+    "genre": "Electronic",
+    "duration": 231
+  },
+  {
+    "id": 12,
+    "title": "Blinding Lights",
+    "artist": "The Weeknd",
+    "genre": "Pop",
+    "duration": 200
+  }
+]
